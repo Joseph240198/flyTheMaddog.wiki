@@ -14,7 +14,7 @@
 
 ## Code
 
-# Primary Flight Controls Signal Adquisition
+# Primary Flight Controls Data Adquisition
 
 ## Primary Flight Controls Cables
 
