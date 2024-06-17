@@ -3,6 +3,11 @@
 
 
 ## Configuration
+### Raspberry Pi
+
+
+
+### High-precision AD HAT
 
 
 
