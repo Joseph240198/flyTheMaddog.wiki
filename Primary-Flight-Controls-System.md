@@ -1,6 +1,7 @@
 # Primary Flight Controls Computer
 ## Hardware used
 
+## Communication architecture
 
 ## Configuration
 ### Raspberry Pi
@@ -8,10 +9,6 @@
 
 
 ### High-precision AD HAT
-
-
-
-## Communication architecture
 
 
 
