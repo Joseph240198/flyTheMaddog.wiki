@@ -1,5 +1,9 @@
-# HARDWARE USED
+# Hardware used
 
 
 
-# wiki2
+# Communication architecture
+
+
+
+# Program
