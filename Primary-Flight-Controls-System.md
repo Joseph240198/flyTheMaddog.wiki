@@ -2,7 +2,7 @@
 ## Hardware used
 The task of reading the position of the primary flight controls and send them to the main computer is performed by a Raspberry Pi 2 model B. Since the position of the controls are ten different analogic signals it is necessary to add an extra board to the Raspberry Pi. This board is an ADC with ten inputs called "High-Precision AD-HAT" from Waveshare.
 ### Raspberry Pi 
-![Raspberry Pi 2 Image](../imagesPFC/raspberry.png)
+![Raspberry Pi 2 Image](./imagesPFC/raspberry.png)
 
 
 ## Communication architecture
