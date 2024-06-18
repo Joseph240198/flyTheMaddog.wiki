@@ -2,7 +2,12 @@
 ***
 # Primary Flight Controls Computer
 ## Hardware used
+<div>
+<img src="https://github.com/Joseph240198/flyTheMaddog/blob/master/imagesPFC/raspberry.png?raw=true" alt="Raspberry Pi 2 Image" width="200" style="float:left" align="right"/>
 The task of reading the position of the primary flight controls and send them to the main computer is performed by a Raspberry Pi 2 model B. Since the position of the controls are ten different analogic signals it is necessary to add an extra board to the Raspberry Pi. This board is an ADC with ten inputs called "High-Precision AD-HAT" from Waveshare.
+<br clear="right">
+</div>
+
 ### [Raspberry Pi 2 Model B](https://www.raspberrypi.com/products/raspberry-pi-2-model-b/) 
 <div>
 <img src="https://github.com/Joseph240198/flyTheMaddog/blob/master/imagesPFC/raspberry.png?raw=true" alt="Raspberry Pi 2 Image" width="400" style="float:left" align="left"/>900MHz quad-core ARM Cortex-A7 CPU<br>
