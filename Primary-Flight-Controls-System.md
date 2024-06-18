@@ -6,11 +6,14 @@ The task of reading the position of the primary flight controls and send them to
 ### Raspberry Pi 
 <p>
 <img src="https://github.com/Joseph240198/flyTheMaddog/blob/master/imagesPFC/raspberry.png?raw=true" alt="Raspberry Pi 2 Image" width="200" style="float:left" />
-texto
+specs
 </p>
 
 ### High-Precision AD-HAT
-
+<p>
+<img src="https://github.com/Joseph240198/flyTheMaddog/blob/master/imagesPFC/ADHAT.png?raw=true" alt="Raspberry Pi 2 Image" width="200" style="float:left" />
+specs
+</p>
 
 ## Communication architecture
 
