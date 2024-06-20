@@ -85,6 +85,17 @@ exit 0
 ```sudo chmod +x /home/pi/inicio_programa.sh ```
 
 #### Main service
+
+After creating the initiallization main script follow this instruction to create de main service:
+
+1. Open or create the service file.
+
+```
+sudo nano /etc/systemd/system/my_program.service
+```
+
+2. Write the service file so the script is executed instead of the executable directly.
+
 ```
 [Unit]
 Description=main
