@@ -57,7 +57,7 @@ Input voltage range (MIN): -2.5V, 0V<br>
 ### Daemon
 In order to execute automatically the executable of the main.c program a daemon must be created. There are many forms of creating a daemon, here is explained the form used and how it is made. First of all, an script is created where a terminal is opened and then the executable is runned. Secondly, a service file should be written to run the script when the computer is started.
 
-#### [Initiallization main script](rspbPFCcode/init_main.txt)
+#### [Initiallization main script](../rspbPFCcode/init_main.txt)
 
 Open a terminal and follow this instructions:
 
