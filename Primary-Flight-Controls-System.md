@@ -80,7 +80,7 @@ sudo /usr/bin/lxterminal --geometry=120x60  -e /home/pi/Desktop/AD_HAT/c/main
 exit 0
 ```
 
-3.Make the script executable.
+3. Make the script executable.
 
 ```sudo chmod +x /home/pi/inicio_programa.sh ```
 
